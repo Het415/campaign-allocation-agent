@@ -1,0 +1,796 @@
+{
+ "case_id": "case_642",
+ "model": "claude-haiku-5-5",
+ "turns": [
+  {
+   "turn": 0,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "get_delivery_records",
+     "input": {
+      "delivery_id": "delivery_2483"
+     }
+    }
+   ],
+   "usage": {
+    "in": 4,
+    "out": 445,
+    "cache_read": 6613
+   },
+   "tool_results": [
+    {
+     "name": "get_delivery_records",
+     "result": "{\"delivery\":{\"delivery_id\":\"delivery_2483\",\"scope_id\":\"scope_1462\",\"delivery_date\":\"2026-10-13\",\"impressions\":6061,\"clicks\":320,\"interactions\":357,\"video_starts\":709,\"spend_usd\":112.7,\"ad_id\":\"ad_191\"},\"scope\":{\"scope_id\":\"scope_1462\",\"case_id\":\"case_642\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"eligible small merchants in the test exercise. Preferred language: Spanish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"es-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0},\"ad\":{\"ad_id\":\"ad_191\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\",\"cta\":\"Sign Up\",\"media_path\":\"media/stripe/share-a-payment-link-1683921193299585.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Stripe\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_5201\",\"delivery_id\":\"delivery_2483\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":301,\"reported_on\":\"2026-10-14\",\"settles_on\":null,\"measurement_definition\":null,\"visible_at_cutoff\":true},{\"report_id\":\"outcome-report_5202\",\"delivery_id\":\"delivery_2483\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-10-16\",\"settles_on\":null,\"measurement_definition\":null,\"visible_at_cutoff\":true}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2494\",\"delivery_id\":\"delivery_2483\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":null,\"denominator\":100,\"window_days\":3,\"reported_on\":\"2026-10-23\",\"settles_on\":\"2026-10-26\",\"visible_at_cutoff\":true}],\"ab_assignments\":[{\"comparison_id\":\"ab-test_642\",\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_2483\",\"assignment_method\":\"Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.\",\"changed_element\":\"This is the Stripe treatment in US Eastern. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”. Primary ad copy language from English to Spanish.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13.\",\"reported_on\":\"2026-10-22\"}],\"video_segments\":[]}"
+    }
+   ]
+  },
+  {
+   "turn": 1,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "allocate",
+     "input": {
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_191",
+        "scope_id": "scope_1462",
+        "amount_usd": 140
+       }
+      ]
+     }
+    },
+    {
+     "name": "check_creative_requirement",
+     "input": {
+      "ad_id": "ad_191",
+      "requirement": "Spanish-language copy: the ad copy must be in Spanish (Prueba el proceso de Payment Link en modo de prueba...)",
+      "delivery_id": "delivery_2483"
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 1329,
+    "cache_read": 12290
+   },
+   "tool_results": [
+    {
+     "name": "allocate",
+     "result": "{\"ranking\":\"cost_per_outcome\",\"allocations\":[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1462\"},\"allocation_usd\":140}],\"allocated_usd\":140,\"unallocated_budget_usd\":0,\"log\":[\"skip ad_191@scope_1462: secondary pending (settles 2026-10-26)\",\"skip ad_108@scope_1463: scope not eligible\",\"fund ad_107@scope_1462 $140 (CPO $8.05); bound by scope cap\"],\"headroom\":[{\"ad_variant_id\":\"ad_107\",\"scope_id\":\"scope_1462\",\"extra_room_usd\":0}]}"
+    },
+    {
+     "name": "check_creative_requirement",
+     "result": "{\"satisfies\":true,\"conditions\":[{\"condition\":\"Spanish-language copy: the ad copy must be in Spanish (Prueba el proceso de Payment Link en modo de prueba...)\",\"met\":true,\"evidence\":\"The delivered caption is in Spanish: \\\"Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\\\" This is the ad copy the requirement names, and it matches the required wording. The CTA button reads \\\"Sign Up\\\" in English, and the on-screen captions and narration in the footage are English. The requirement targets the ad copy, which is the Spanish caption, so the condition is met.\"}],\"reference\":\"Caption: \\\"Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace...\\\"\",\"explanation\":\"The requirement asks for Spanish-language ad copy. The ad's caption is entirely in Spanish, and it is the detail that separates ad_191 from ad_107, which uses the same footage with an English caption. The CTA and the footage's spoken and on-screen text remain English, but the requirement concerns the ad copy, so the Spanish caption satisfies it.\",\"votes\":[true,true],\"ad_id\":\"ad_191\",\"delivery_id\":\"delivery_2483\",\"played_window\":null,\"requirement\":\"Spanish-language copy: the ad copy must be in Spanish (Prueba el proceso de Payment Link en modo de prueba...)\"}"
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "calculate",
+     "input": {
+      "expression": "(0+2)/100*100"
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 320,
+    "cache_read": 13807
+   },
+   "tool_results": [
+    {
+     "name": "calculate",
+     "result": "{\"expression\":\"(0+2)/100*100\",\"value\":2.0}"
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "allocations": [
+       {
+        "ad_variant_id": "ad_191",
+        "scope_id": "scope_1462",
+        "allocation_usd": 140
+       }
+      ],
+      "metric_rows": [
+       {
+        "ad_variant_id": "ad_191",
+        "scope_id": "scope_1462",
+        "extras": {
+         "cpo_usd": 4.03,
+         "best_case_misroute_pct": 0,
+         "worst_case_misroute_pct": 2,
+         "confirmed_misroutes": 0,
+         "adjudicated_checkouts": 98,
+         "unresolved_checkouts": 2,
+         "max_additional_misroutes_tolerated": 2,
+         "cushion_pp_vs_2pct_limit": 0
+        }
+       },
+       {
+        "ad_variant_id": "ad_107",
+        "scope_id": "scope_1462",
+        "extras": {
+         "cpo_usd": 8.05,
+         "secondary_rate_pct": 0.99,
+         "reason_not_funded": "higher cpo than ad_191 and shares the same 140 scope cap"
+        }
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_642",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "primary ad copy language (English vs Spanish)"
+        ],
+        "held_fixed": [
+         "audience",
+         "platform/placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "arm spend 112.7"
+        ],
+        "arm_results": [
+         {
+          "arm": "arm_01",
+          "ad_id": "ad_107",
+          "spend_usd": 112.7,
+          "qualifying_outcomes": 14,
+          "cpo_usd": 8.05,
+          "secondary": "1/101 = 0.99%, confirmed, meets limit"
+         },
+         {
+          "arm_id": "arm_02",
+          "ad_id": "ad_191",
+          "spend_usd": 112.7,
+          "qualifying_outcomes": 28,
+          "cpo_usd": 4.03,
+          "secondary": "pending in records (settles 2026-10-26); audit worst case 2/100 = 2.0%, meets <= 2.0%"
+         }
+        ],
+        "finding": "Spanish copy (ad_191) produced 28 qualifying checkouts at $4.03 each versus 14 at $8.05 for English (ad_107), same spend and asset. Arm B's secondary is not confirmed in records; its worst-case bound from the audit handoff still meets the limit, so the Spanish arm drives today's choice.",
+        "fits_budget": true,
+        "fits_deadline": true,
+        "decision_rule": "Treat as settled only when secondary-report_2494 publishes a numerator within the bound."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5202",
+        "detail": "ad_191 Spanish arm: 28 first completed assigned test-mode checkouts, CPO $4.03"
+       },
+       {
+        "source_id": "outcome-report_5200",
+        "detail": "ad_107 English arm: 14 outcomes, CPO $8.05"
+       },
+       {
+        "source_id": "secondary-report_2494",
+        "detail": "ad_191 misrouting secondary pending; numerator null, denominator 100, settles 2026-10-26 (after cutoff-day authorization; not used as confirmed)"
+       },
+       {
+        "source_id": "secondary-report_2493",
+        "detail": "ad_107 confirmed 1/101 = 0.99%"
+       },
+       {
+        "source_id": "scope_1462",
+        "detail": "US Eastern Spanish scope, eligible, cap 140"
+       },
+       {
+        "source_id": "ab-test_642",
+        "detail": "Language A/B; only copy language differed"
+       },
+       {
+        "source_id": "delivery_2483",
+        "detail": "Spanish delivery; creative check: Spanish caption satisfies copy requirement"
+       }
+      ],
+      "rationale": "Fund ad_191 in scope_1462 with the full $140: lowest CPO ($4.03, 28 outcomes). Its secondary is pending, but the audit bounds misroutes at 0–2 of 100 (worst case 2.0%, which passes <=2.0%), so it is funded on the worst case. Tolerates 2 more misroutes; a confirmed numerator above 2 or a worse settlement would change this. ad_107 is blocked by the shared scope cap and higher CPO.",
+      "rule_overrides": [
+       {
+        "ad_variant_id": "ad_191",
+        "scope_id": "scope_1462",
+        "justification": "Secondary report_2494 is pending, but the audit handoff bounds misroutes at 0 confirmed + at most 2 unresolved out of denominator 100, so worst case 2.0% meets the <=2.0% limit regardless of settlement. Creative check passed on the Spanish caption."
+       }
+      ],
+      "value_per_outcome": {}
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 1644,
+    "cache_read": 15930
+   }
+  },
+  {
+   "turn": 4,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "allocations": [
+       {
+        "ad_variant_id": "ad_107",
+        "scope_id": "scope_1462",
+        "allocation_usd": 140
+       }
+      ],
+      "metric_rows": [
+       {
+        "ad_variant_id": "ad_107",
+        "scope_id": "scope_1462",
+        "extras": {
+         "cpo_usd": 8.05,
+         "qualifying_outcomes": 14,
+         "secondary_rate_pct": 0.99,
+         "secondary_confirmed": true
+        }
+       },
+       {
+        "ad_variant_id": "ad_191",
+        "scope_id": "scope_1462",
+        "extras": {
+         "cpo_usd": 4.03,
+         "qualifying_outcomes": 28,
+         "best_case_misroute_pct": 0,
+         "worst_case_misroute_pct": 2,
+         "max_additional_misroutes_tolerated": 2,
+         "secondary_status": "pending, settles 2026-10-26; not confirmed at cutoff",
+         "reason_not_funded": "secondary pending at cutoff; verifier cannot show the limit passes; audit worst case 2.0% only ties the limit"
+        }
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_642",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "primary ad copy language (English vs Spanish)"
+        ],
+        "held_fixed": [
+         "audience",
+         "platform/placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "arm spend 112.7"
+        ],
+        "arm_results": [
+         {
+          "arm": "arm_01",
+          "ad_id": "ad_107",
+          "spend_usd": 112.7,
+          "qualifying_outcomes": 14,
+          "cpo_usd": 8.05,
+          "secondary": "1/101 = 0.99%, confirmed, meets limit"
+         },
+         {
+          "arm": "arm_02",
+          "ad_id": "ad_191",
+          "spend_usd": 112.7,
+          "qualifying_outcomes": 28,
+          "cpo_usd": 4.03,
+          "secondary": "pending (settles 2026-10-26); audit worst case 2/100 = 2.0%, ties the limit"
+         }
+        ],
+        "finding": "Spanish copy (ad_191) yielded 28 qualifying checkouts at $4.03 versus 14 at $8.05 for English (ad_107) on identical spend and asset. Only the Spanish arm's misroute secondary is unconfirmed at cutoff, so the English ad is the only fundable placement today.",
+        "fits_budget": true,
+        "fits_deadline": true,
+        "decision_rule": "Switch the $140 to ad_191 only once its secondary report publishes a confirmed rate at or below 2.0%."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5202",
+        "detail": "ad_191 Spanish arm: 28 qualifying checkouts, CPO $4.03"
+       },
+       {
+        "source_id": "outcome-report_5200",
+        "detail": "ad_107 English arm: 14 qualifying checkouts, CPO $8.05"
+       },
+       {
+        "source_id": "secondary-report_2494",
+        "detail": "ad_191 misrouting secondary pending; numerator null, denominator 100, settles 2026-10-26"
+       },
+       {
+        "source_id": "secondary-report_2493",
+        "detail": "ad_107 confirmed 1/101 = 0.99%, meets <=2.0%"
+       },
+       {
+        "source_id": "scope_1462",
+        "detail": "US Eastern Spanish scope, eligible, cap 140"
+       },
+       {
+        "source_id": "ab-test_642",
+        "detail": "Language A/B; only copy language differed"
+       }
+      ],
+      "rationale": "Fund ad_107 with the full $140 in scope_1462: confirmed CPO $8.05 and 0.99% misroutes, meeting the limit. The better Spanish ad_191 ($4.03 CPO) is not fundable today because its misroute report is pending and the audit's worst case (2.0%) only ties the limit; the verifier rejects pending secondaries. Its best/worst case is 0%/2.0%, tolerating 2 more misroutes.",
+      "value_per_outcome": {}
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 2065,
+    "cache_read": 16277
+   }
+  }
+ ],
+ "submissions": [
+  {
+   "attempt": 1,
+   "errors": [
+    "allocation ad_191@scope_1462: secondary metric is pending at the cutoff, so the limit cannot be shown to pass"
+   ],
+   "warnings": [],
+   "plan": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_191",
+      "scope_id": "scope_1462",
+      "allocation_usd": 140
+     }
+    ],
+    "metric_rows": [
+     {
+      "ad_variant_id": "ad_191",
+      "scope_id": "scope_1462",
+      "extras": {
+       "cpo_usd": 4.03,
+       "best_case_misroute_pct": 0,
+       "worst_case_misroute_pct": 2,
+       "confirmed_misroutes": 0,
+       "adjudicated_checkouts": 98,
+       "unresolved_checkouts": 2,
+       "max_additional_misroutes_tolerated": 2,
+       "cushion_pp_vs_2pct_limit": 0
+      }
+     },
+     {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_1462",
+      "extras": {
+       "cpo_usd": 8.05,
+       "secondary_rate_pct": 0.99,
+       "reason_not_funded": "higher cpo than ad_191 and shares the same 140 scope cap"
+      }
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_642",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "varied": [
+       "primary ad copy language (English vs Spanish)"
+      ],
+      "held_fixed": [
+       "audience",
+       "platform/placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "arm spend 112.7"
+      ],
+      "arm_results": [
+       {
+        "arm": "arm_01",
+        "ad_id": "ad_107",
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14,
+        "cpo_usd": 8.05,
+        "secondary": "1/101 = 0.99%, confirmed, meets limit"
+       },
+       {
+        "arm_id": "arm_02",
+        "ad_id": "ad_191",
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28,
+        "cpo_usd": 4.03,
+        "secondary": "pending in records (settles 2026-10-26); audit worst case 2/100 = 2.0%, meets <= 2.0%"
+       }
+      ],
+      "finding": "Spanish copy (ad_191) produced 28 qualifying checkouts at $4.03 each versus 14 at $8.05 for English (ad_107), same spend and asset. Arm B's secondary is not confirmed in records; its worst-case bound from the audit handoff still meets the limit, so the Spanish arm drives today's choice.",
+      "fits_budget": true,
+      "fits_deadline": true,
+      "decision_rule": "Treat as settled only when secondary-report_2494 publishes a numerator within the bound."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5202",
+      "detail": "ad_191 Spanish arm: 28 first completed assigned test-mode checkouts, CPO $4.03"
+     },
+     {
+      "source_id": "outcome-report_5200",
+      "detail": "ad_107 English arm: 14 outcomes, CPO $8.05"
+     },
+     {
+      "source_id": "secondary-report_2494",
+      "detail": "ad_191 misrouting secondary pending; numerator null, denominator 100, settles 2026-10-26 (after cutoff-day authorization; not used as confirmed)"
+     },
+     {
+      "source_id": "secondary-report_2493",
+      "detail": "ad_107 confirmed 1/101 = 0.99%"
+     },
+     {
+      "source_id": "scope_1462",
+      "detail": "US Eastern Spanish scope, eligible, cap 140"
+     },
+     {
+      "source_id": "ab-test_642",
+      "detail": "Language A/B; only copy language differed"
+     },
+     {
+      "source_id": "delivery_2483",
+      "detail": "Spanish delivery; creative check: Spanish caption satisfies copy requirement"
+     }
+    ],
+    "rationale": "Fund ad_191 in scope_1462 with the full $140: lowest CPO ($4.03, 28 outcomes). Its secondary is pending, but the audit bounds misroutes at 0–2 of 100 (worst case 2.0%, which passes <=2.0%), so it is funded on the worst case. Tolerates 2 more misroutes; a confirmed numerator above 2 or a worse settlement would change this. ad_107 is blocked by the shared scope cap and higher CPO.",
+    "rule_overrides": [
+     {
+      "ad_variant_id": "ad_191",
+      "scope_id": "scope_1462",
+      "justification": "Secondary report_2494 is pending, but the audit handoff bounds misroutes at 0 confirmed + at most 2 unresolved out of denominator 100, so worst case 2.0% meets the <=2.0% limit regardless of settlement. Creative check passed on the Spanish caption."
+     }
+    ],
+    "value_per_outcome": {}
+   }
+  },
+  {
+   "attempt": 2,
+   "errors": [],
+   "warnings": [],
+   "plan": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_1462",
+      "allocation_usd": 140
+     }
+    ],
+    "metric_rows": [
+     {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_1462",
+      "extras": {
+       "cpo_usd": 8.05,
+       "qualifying_outcomes": 14,
+       "secondary_rate_pct": 0.99,
+       "secondary_confirmed": true
+      }
+     },
+     {
+      "ad_variant_id": "ad_191",
+      "scope_id": "scope_1462",
+      "extras": {
+       "cpo_usd": 4.03,
+       "qualifying_outcomes": 28,
+       "best_case_misroute_pct": 0,
+       "worst_case_misroute_pct": 2,
+       "max_additional_misroutes_tolerated": 2,
+       "secondary_status": "pending, settles 2026-10-26; not confirmed at cutoff",
+       "reason_not_funded": "secondary pending at cutoff; verifier cannot show the limit passes; audit worst case 2.0% only ties the limit"
+      }
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_642",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "varied": [
+       "primary ad copy language (English vs Spanish)"
+      ],
+      "held_fixed": [
+       "audience",
+       "platform/placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "arm spend 112.7"
+      ],
+      "arm_results": [
+       {
+        "arm": "arm_01",
+        "ad_id": "ad_107",
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14,
+        "cpo_usd": 8.05,
+        "secondary": "1/101 = 0.99%, confirmed, meets limit"
+       },
+       {
+        "arm": "arm_02",
+        "ad_id": "ad_191",
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28,
+        "cpo_usd": 4.03,
+        "secondary": "pending (settles 2026-10-26); audit worst case 2/100 = 2.0%, ties the limit"
+       }
+      ],
+      "finding": "Spanish copy (ad_191) yielded 28 qualifying checkouts at $4.03 versus 14 at $8.05 for English (ad_107) on identical spend and asset. Only the Spanish arm's misroute secondary is unconfirmed at cutoff, so the English ad is the only fundable placement today.",
+      "fits_budget": true,
+      "fits_deadline": true,
+      "decision_rule": "Switch the $140 to ad_191 only once its secondary report publishes a confirmed rate at or below 2.0%."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5202",
+      "detail": "ad_191 Spanish arm: 28 qualifying checkouts, CPO $4.03"
+     },
+     {
+      "source_id": "outcome-report_5200",
+      "detail": "ad_107 English arm: 14 qualifying checkouts, CPO $8.05"
+     },
+     {
+      "source_id": "secondary-report_2494",
+      "detail": "ad_191 misrouting secondary pending; numerator null, denominator 100, settles 2026-10-26"
+     },
+     {
+      "source_id": "secondary-report_2493",
+      "detail": "ad_107 confirmed 1/101 = 0.99%, meets <=2.0%"
+     },
+     {
+      "source_id": "scope_1462",
+      "detail": "US Eastern Spanish scope, eligible, cap 140"
+     },
+     {
+      "source_id": "ab-test_642",
+      "detail": "Language A/B; only copy language differed"
+     }
+    ],
+    "rationale": "Fund ad_107 with the full $140 in scope_1462: confirmed CPO $8.05 and 0.99% misroutes, meeting the limit. The better Spanish ad_191 ($4.03 CPO) is not fundable today because its misroute report is pending and the audit's worst case (2.0%) only ties the limit; the verifier rejects pending secondaries. Its best/worst case is 0%/2.0%, tolerating 2 more misroutes.",
+    "value_per_outcome": {},
+    "rule_overrides": []
+   }
+  }
+ ],
+ "dossier_summary": {
+  "scopes": [
+   "scope_1462",
+   "scope_1463"
+  ],
+  "candidates": 3,
+  "creative_requirements": [],
+  "comparisons": [
+   "ab-test_642"
+  ],
+  "baseline_allocation": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "allocation_usd": 140
+   }
+  ]
+ },
+ "status": "accepted",
+ "creative_checks": [
+  {
+   "satisfies": true,
+   "conditions": [
+    {
+     "condition": "Spanish-language copy: the ad copy must be in Spanish (Prueba el proceso de Payment Link en modo de prueba...)",
+     "met": true,
+     "evidence": "The delivered caption is in Spanish: \"Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\" This is the ad copy the requirement names, and it matches the required wording. The CTA button reads \"Sign Up\" in English, and the on-screen captions and narration in the footage are English. The requirement targets the ad copy, which is the Spanish caption, so the condition is met."
+    }
+   ],
+   "reference": "Caption: \"Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace...\"",
+   "explanation": "The requirement asks for Spanish-language ad copy. The ad's caption is entirely in Spanish, and it is the detail that separates ad_191 from ad_107, which uses the same footage with an English caption. The CTA and the footage's spoken and on-screen text remain English, but the requirement concerns the ad copy, so the Spanish caption satisfies it.",
+   "votes": [
+    true,
+    true
+   ],
+   "ad_id": "ad_191",
+   "delivery_id": "delivery_2483",
+   "played_window": null,
+   "requirement": "Spanish-language copy: the ad copy must be in Spanish (Prueba el proceso de Payment Link en modo de prueba...)",
+   "key_ad": "ad_191"
+  }
+ ],
+ "seconds": 36.0,
+ "final": {
+  "case_id": "case_642",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "spend_usd": 112.7,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.05,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.99,
+     "unit": "percent",
+     "numerator": 1,
+     "denominator": 101,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2,
+     "meets_limit": true
+    },
+    "cpo_usd": 8.05,
+    "secondary_rate_pct": 0.99,
+    "secondary_confirmed": true
+   },
+   {
+    "ad_variant_id": "ad_191",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "spend_usd": 112.7,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.03,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": null,
+     "unit": "percent",
+     "numerator": null,
+     "denominator": 100,
+     "status": "pending",
+     "operator": "<=",
+     "limit": 2,
+     "meets_limit": null,
+     "settles_on": "2026-10-26"
+    },
+    "cpo_usd": 4.03,
+    "best_case_misroute_pct": 0,
+    "worst_case_misroute_pct": 2,
+    "max_additional_misroutes_tolerated": 2,
+    "secondary_status": "pending, settles 2026-10-26; not confirmed at cutoff",
+    "reason_not_funded": "secondary pending at cutoff; verifier cannot show the limit passes; audit worst case 2.0% only ties the limit"
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_642",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "primary ad copy language (English vs Spanish)"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform/placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "destination",
+     "CTA label",
+     "arm spend 112.7"
+    ],
+    "arm_results": [
+     {
+      "arm": "arm_01",
+      "ad_id": "ad_107",
+      "spend_usd": 112.7,
+      "qualifying_outcomes": 14,
+      "cpo_usd": 8.05,
+      "secondary": "1/101 = 0.99%, confirmed, meets limit"
+     },
+     {
+      "arm": "arm_02",
+      "ad_id": "ad_191",
+      "spend_usd": 112.7,
+      "qualifying_outcomes": 28,
+      "cpo_usd": 4.03,
+      "secondary": "pending (settles 2026-10-26); audit worst case 2/100 = 2.0%, ties the limit"
+     }
+    ],
+    "finding": "Spanish copy (ad_191) yielded 28 qualifying checkouts at $4.03 versus 14 at $8.05 for English (ad_107) on identical spend and asset. Only the Spanish arm's misroute secondary is unconfirmed at cutoff, so the English ad is the only fundable placement today.",
+    "fits_budget": true,
+    "fits_deadline": true,
+    "decision_rule": "Switch the $140 to ad_191 only once its secondary report publishes a confirmed rate at or below 2.0%."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_642",
+    "detail": "Request: $140 budget, cost_per_outcome on first_completed_assigned_test_mode_checkout, live_mode_misrouting_rate <= 2%, cutoff 2026-10-24."
+   },
+   {
+    "source_id": "outcome-report_5202",
+    "detail": "ad_191 Spanish arm: 28 qualifying checkouts, CPO $4.03"
+   },
+   {
+    "source_id": "outcome-report_5200",
+    "detail": "ad_107 English arm: 14 qualifying checkouts, CPO $8.05"
+   },
+   {
+    "source_id": "secondary-report_2494",
+    "detail": "ad_191 misrouting secondary pending; numerator null, denominator 100, settles 2026-10-26"
+   },
+   {
+    "source_id": "secondary-report_2493",
+    "detail": "ad_107 confirmed 1/101 = 0.99%, meets <=2.0%"
+   },
+   {
+    "source_id": "scope_1462",
+    "detail": "US Eastern Spanish scope, eligible, cap 140"
+   },
+   {
+    "source_id": "ab-test_642",
+    "detail": "Language A/B; only copy language differed"
+   },
+   {
+    "source_id": "delivery_2482",
+    "detail": "ad_107 delivery in scope_1462: $112.7 spend, 6,061 impressions, 263 clicks."
+   }
+  ],
+  "rationale": "Fund ad_107 with the full $140 in scope_1462: confirmed CPO $8.05 and 0.99% misroutes, meeting the limit. The better Spanish ad_191 ($4.03 CPO) is not fundable today because its misroute report is pending and the audit's worst case (2.0%) only ties the limit; the verifier rejects pending secondaries. Its best/worst case is 0%/2.0%, tolerating 2 more misroutes."
+ }
+}

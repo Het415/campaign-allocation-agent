@@ -1,0 +1,497 @@
+{
+ "case_id": "case_54",
+ "model": "claude-haiku-5-5",
+ "turns": [
+  {
+   "turn": 0,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "get_delivery_records",
+     "input": {
+      "delivery_id": "delivery_825"
+     }
+    },
+    {
+     "name": "get_delivery_records",
+     "input": {
+      "delivery_id": "delivery_826"
+     }
+    }
+   ],
+   "usage": {
+    "in": 4,
+    "out": 724,
+    "cache_read": 6613
+   },
+   "tool_results": [
+    {
+     "name": "get_delivery_records",
+     "result": "{\"delivery\":{\"delivery_id\":\"delivery_825\",\"scope_id\":\"scope_336\",\"delivery_date\":\"2026-03-08\",\"impressions\":120388,\"clicks\":3309,\"interactions\":4172,\"video_starts\":16140,\"spend_usd\":1453.08,\"ad_id\":\"ad_41\"},\"scope\":{\"scope_id\":\"scope_336\",\"case_id\":\"case_54\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Phone switchers checking whether their chats and photos will transfer\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0},\"ad\":{\"ad_id\":\"ad_41\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_1650\",\"delivery_id\":\"delivery_825\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":1180,\"reported_on\":\"2026-03-10\",\"settles_on\":null,\"measurement_definition\":null,\"visible_at_cutoff\":true},{\"report_id\":\"outcome-report_1651\",\"delivery_id\":\"delivery_825\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":228,\"reported_on\":\"2026-03-16\",\"settles_on\":null,\"measurement_definition\":null,\"visible_at_cutoff\":true},{\"report_id\":\"outcome-report_1654\",\"delivery_id\":\"delivery_825\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-03-18\",\"settles_on\":null,\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include existing Samsung household, wrong featured device, or later return.\",\"visible_at_cutoff\":true}],\"secondary_reports\":[{\"report_id\":\"secondary-report_894\",\"delivery_id\":\"delivery_825\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":90,\"denominator\":1180,\"window_days\":7,\"reported_on\":\"2026-03-18\",\"settles_on\":null,\"visible_at_cutoff\":true}],\"ab_assignments\":[],\"video_segments\":[]}"
+    },
+    {
+     "name": "get_delivery_records",
+     "result": "{\"delivery\":{\"delivery_id\":\"delivery_826\",\"scope_id\":\"scope_336\",\"delivery_date\":\"2026-03-08\",\"impressions\":149825,\"clicks\":4276,\"interactions\":5265,\"video_starts\":42936,\"spend_usd\":1453.08,\"ad_id\":\"ad_42\"},\"scope\":{\"scope_id\":\"scope_336\",\"case_id\":\"case_54\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Phone switchers checking whether their chats and photos will transfer\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0},\"ad\":{\"ad_id\":\"ad_42\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_1652\",\"delivery_id\":\"delivery_826\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":972,\"reported_on\":\"2026-03-09\",\"settles_on\":null,\"measurement_definition\":null,\"visible_at_cutoff\":true},{\"report_id\":\"outcome-report_1653\",\"delivery_id\":\"delivery_826\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":156,\"reported_on\":\"2026-03-16\",\"settles_on\":null,\"measurement_definition\":null,\"visible_at_cutoff\":true}],\"secondary_reports\":[{\"report_id\":\"secondary-report_895\",\"delivery_id\":\"delivery_826\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":72,\"denominator\":972,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"settles_on\":null,\"visible_at_cutoff\":true}],\"ab_assignments\":[],\"video_segments\":[]}"
+    }
+   ]
+  },
+  {
+   "turn": 1,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "calculate",
+     "input": {
+      "expression": "floor(150/1453.08*108)"
+     }
+    },
+    {
+     "name": "calculate",
+     "input": {
+      "expression": "floor(71/1453.08*156)"
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 239,
+    "cache_read": 11450
+   },
+   "tool_results": [
+    {
+     "name": "calculate",
+     "result": "{\"expression\":\"floor(150/1453.08*108)\",\"value\":11}"
+    },
+    {
+     "name": "calculate",
+     "result": "{\"expression\":\"floor(71/1453.08*156)\",\"value\":7}"
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "allocate",
+     "input": {
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_336",
+        "amount_usd": 150
+       }
+      ],
+      "ranking": "outcomes",
+      "min_outcomes": 1
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 371,
+    "cache_read": 13816
+   },
+   "tool_results": [
+    {
+     "name": "allocate",
+     "result": "{\"ranking\":\"outcomes\",\"allocations\":[{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_336\"},\"allocation_usd\":71}],\"allocated_usd\":71,\"unallocated_budget_usd\":89,\"log\":[\"skip ad_41@scope_337: scope not eligible\",\"fund ad_42@scope_336 $71 (156 outcomes); bound by ad limit\",\"skip ad_41@scope_336: fixed block $150 exceeds room $89 (scope cap)\"],\"headroom\":[{\"ad_variant_id\":\"ad_42\",\"scope_id\":\"scope_336\",\"extra_room_usd\":0}]}"
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "allocate",
+     "input": {
+      "include_only": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_336"
+       }
+      ],
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_336",
+        "amount_usd": 150
+       }
+      ],
+      "ranking": "outcomes"
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 377,
+    "cache_read": 14157
+   },
+   "tool_results": [
+    {
+     "name": "allocate",
+     "result": "{\"ranking\":\"outcomes\",\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"allocation_usd\":150}],\"allocated_usd\":150,\"unallocated_budget_usd\":10,\"log\":[\"fund ad_41@scope_336 $150 (108 outcomes); bound by fixed block\"],\"headroom\":[{\"ad_variant_id\":\"ad_41\",\"scope_id\":\"scope_336\",\"extra_room_usd\":0}]}"
+    }
+   ]
+  },
+  {
+   "turn": 4,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "allocations": [
+       {
+        "ad_variant_id": "ad_41",
+        "scope_id": "scope_336",
+        "allocation_usd": 150
+       }
+      ],
+      "metric_rows": [
+       {
+        "ad_variant_id": "ad_41",
+        "scope_id": "scope_336",
+        "extras": {
+         "quoted_block_usd": 150,
+         "historical_spend_usd": 1453.08,
+         "controlling_outcomes": 108,
+         "projected_retained_orders": 11,
+         "secondary_rate_pct": 7.63,
+         "meets_10pct_limit": true
+        }
+       },
+       {
+        "ad_variant_id": "ad_42",
+        "scope_id": "scope_336",
+        "extras": {
+         "quoted_block_usd": 71,
+         "historical_spend_usd": 1453.08,
+         "controlling_outcomes": 156,
+         "projected_retained_orders": 7,
+         "secondary_rate_pct": 7.41,
+         "meets_10pct_limit": true,
+         "rejected_reason": "lower projected count; 150 and 71 blocks cannot both fit scope cap 160"
+        }
+       },
+       {
+        "ad_variant_id": "ad_41",
+        "scope_id": "scope_337",
+        "extras": {
+         "rejected_reason": "scope not eligible (KR/Seoul, Android)"
+        }
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible $150 block for ad_41 in scope_336, effective 2026-03-25"
+       },
+       {
+        "source_id": "ad-limit_715",
+        "detail": "Signed indivisible $71 block for ad_42 in scope_336, effective 2026-03-25"
+       },
+       {
+        "source_id": "outcome-report_1654",
+        "detail": "Controlling signed review for ad_41 delivery_825: 108 retained eligible Fold8 switcher orders; replaces superseded 228 snapshot (outcome-report_1651)"
+       },
+       {
+        "source_id": "outcome-report_1653",
+        "detail": "ad_42 delivery_826: 156 retained eligible Fold8 switcher orders, no superseding report"
+       },
+       {
+        "source_id": "secondary-report_894",
+        "detail": "ad_41 eligible Fold8 return rate 90/1180 = 7.63%, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_895",
+        "detail": "ad_42 eligible Fold8 return rate 72/972 = 7.41%, meets <=10%"
+       },
+       {
+        "source_id": "scope_337",
+        "detail": "Ineligible (KR, Seoul, Android) so excluded"
+       }
+      ],
+      "rationale": "Fund ad_41 in scope_336 at its signed $150 block: 150/1453.08 × 108 retained orders projects to 11, versus 7 for the $71 ad_42 block. Both pass the 10% return ceiling (7.63% vs 7.41%), and the two blocks cannot both fit the $160 scope cap. The remaining $10 cannot buy a partial block.",
+      "value_per_outcome": {}
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 1169,
+    "cache_read": 14755
+   }
+  }
+ ],
+ "submissions": [
+  {
+   "attempt": 1,
+   "errors": [],
+   "warnings": [],
+   "plan": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_336",
+      "allocation_usd": 150
+     }
+    ],
+    "metric_rows": [
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_336",
+      "extras": {
+       "quoted_block_usd": 150,
+       "historical_spend_usd": 1453.08,
+       "controlling_outcomes": 108,
+       "projected_retained_orders": 11,
+       "secondary_rate_pct": 7.63,
+       "meets_10pct_limit": true
+      }
+     },
+     {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_336",
+      "extras": {
+       "quoted_block_usd": 71,
+       "historical_spend_usd": 1453.08,
+       "controlling_outcomes": 156,
+       "projected_retained_orders": 7,
+       "secondary_rate_pct": 7.41,
+       "meets_10pct_limit": true,
+       "rejected_reason": "lower projected count; 150 and 71 blocks cannot both fit scope cap 160"
+      }
+     },
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_337",
+      "extras": {
+       "rejected_reason": "scope not eligible (KR/Seoul, Android)"
+      }
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_713",
+      "detail": "Signed indivisible $150 block for ad_41 in scope_336, effective 2026-03-25"
+     },
+     {
+      "source_id": "ad-limit_715",
+      "detail": "Signed indivisible $71 block for ad_42 in scope_336, effective 2026-03-25"
+     },
+     {
+      "source_id": "outcome-report_1654",
+      "detail": "Controlling signed review for ad_41 delivery_825: 108 retained eligible Fold8 switcher orders; replaces superseded 228 snapshot (outcome-report_1651)"
+     },
+     {
+      "source_id": "outcome-report_1653",
+      "detail": "ad_42 delivery_826: 156 retained eligible Fold8 switcher orders, no superseding report"
+     },
+     {
+      "source_id": "secondary-report_894",
+      "detail": "ad_41 eligible Fold8 return rate 90/1180 = 7.63%, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_895",
+      "detail": "ad_42 eligible Fold8 return rate 72/972 = 7.41%, meets <=10%"
+     },
+     {
+      "source_id": "scope_337",
+      "detail": "Ineligible (KR, Seoul, Android) so excluded"
+     }
+    ],
+    "rationale": "Fund ad_41 in scope_336 at its signed $150 block: 150/1453.08 × 108 retained orders projects to 11, versus 7 for the $71 ad_42 block. Both pass the 10% return ceiling (7.63% vs 7.41%), and the two blocks cannot both fit the $160 scope cap. The remaining $10 cannot buy a partial block.",
+    "value_per_outcome": {},
+    "rule_overrides": []
+   }
+  }
+ ],
+ "dossier_summary": {
+  "scopes": [
+   "scope_336",
+   "scope_337"
+  ],
+  "candidates": 3,
+  "creative_requirements": [],
+  "comparisons": [],
+  "baseline_allocation": [
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "allocation_usd": 71
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "allocation_usd": 89
+   }
+  ]
+ },
+ "status": "accepted",
+ "creative_checks": [],
+ "seconds": 13.4,
+ "final": {
+  "case_id": "case_54",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 10,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 108,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.63,
+     "unit": "percent",
+     "numerator": 90,
+     "denominator": 1180,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "quoted_block_usd": 150,
+    "historical_spend_usd": 1453.08,
+    "controlling_outcomes": 108,
+    "projected_retained_orders": 11,
+    "secondary_rate_pct": 7.63,
+    "meets_10pct_limit": true
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 156,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "numerator": 72,
+     "denominator": 972,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "quoted_block_usd": 71,
+    "historical_spend_usd": 1453.08,
+    "controlling_outcomes": 156,
+    "projected_retained_orders": 7,
+    "secondary_rate_pct": 7.41,
+    "meets_10pct_limit": true,
+    "rejected_reason": "lower projected count; 150 and 71 blocks cannot both fit scope cap 160"
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_337"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 288,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.02,
+     "unit": "percent",
+     "numerator": 60,
+     "denominator": 855,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "rejected_reason": "scope not eligible (KR/Seoul, Android)"
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_54",
+    "detail": "Request: $160 budget, max_confirmed_outcomes on retained_eligible_fold8_switcher_order, eligible_fold8_return_rate <= 10%, cutoff 2026-03-26."
+   },
+   {
+    "source_id": "ad-limit_713",
+    "detail": "Signed indivisible $150 block for ad_41 in scope_336, effective 2026-03-25"
+   },
+   {
+    "source_id": "ad-limit_715",
+    "detail": "Signed indivisible $71 block for ad_42 in scope_336, effective 2026-03-25"
+   },
+   {
+    "source_id": "outcome-report_1654",
+    "detail": "Controlling signed review for ad_41 delivery_825: 108 retained eligible Fold8 switcher orders; replaces superseded 228 snapshot (outcome-report_1651)"
+   },
+   {
+    "source_id": "outcome-report_1653",
+    "detail": "ad_42 delivery_826: 156 retained eligible Fold8 switcher orders, no superseding report"
+   },
+   {
+    "source_id": "secondary-report_894",
+    "detail": "ad_41 eligible Fold8 return rate 90/1180 = 7.63%, meets <=10%"
+   },
+   {
+    "source_id": "secondary-report_895",
+    "detail": "ad_42 eligible Fold8 return rate 72/972 = 7.41%, meets <=10%"
+   },
+   {
+    "source_id": "scope_337",
+    "detail": "Ineligible (KR, Seoul, Android) so excluded"
+   },
+   {
+    "source_id": "scope_336",
+    "detail": "Eligible placement with a $160 scope cap."
+   },
+   {
+    "source_id": "delivery_825",
+    "detail": "ad_41 delivery in scope_336: $1453.08 spend, 120,388 impressions, 3,309 clicks."
+   }
+  ],
+  "rationale": "Fund ad_41 in scope_336 at its signed $150 block: 150/1453.08 × 108 retained orders projects to 11, versus 7 for the $71 ad_42 block. Both pass the 10% return ceiling (7.63% vs 7.41%), and the two blocks cannot both fit the $160 scope cap. The remaining $10 cannot buy a partial block."
+ }
+}

@@ -1,0 +1,1128 @@
+{
+ "case_id": "case_71",
+ "model": "claude-haiku-5-5",
+ "turns": [
+  {
+   "turn": 0,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "check_creative_requirement",
+     "input": {
+      "ad_id": "ad_200",
+      "delivery_id": "delivery_1978",
+      "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+     }
+    },
+    {
+     "name": "check_creative_requirement",
+     "input": {
+      "ad_id": "ad_201",
+      "delivery_id": "delivery_1979",
+      "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_200",
+      "delivery_id": "delivery_1978"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_201",
+      "delivery_id": "delivery_1979"
+     }
+    }
+   ],
+   "usage": {
+    "in": 4,
+    "out": 984,
+    "cache_read": 6613
+   },
+   "tool_results": [
+    {
+     "name": "check_creative_requirement",
+     "result": "{\"satisfies\":true,\"conditions\":[{\"condition\":\"Forward-facing outdoor running footage\",\"met\":true,\"evidence\":\"Across 00:00.4–00:04.4 the footage is outdoors on residential streets with trees, lawns, and houses. She is jogging, and at t=0.40s, 1.88s, and 4.35s she is shown facing the camera. It is not a fit-only side profile.\"},{\"condition\":\"Training caption is present\",\"met\":true,\"evidence\":\"Every played frame carries the burned-in caption \\\"Signed up for a 5K with my runner sister... accidentally joined training camp.\\\"\"},{\"condition\":\"Only the footage that actually played is judged (00:00.4–00:04.4)\",\"met\":true,\"evidence\":\"The judged clip is the 4.0s street-running training-story opening. It contains no hotel-room or race-day sequences that would conflict with the slot.\"},{\"condition\":\"Caption and CTA as served (\\\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\\\" / \\\"Shop now\\\")\",\"met\":null,\"evidence\":\"Delivered copy is served as-is; this is not a visual condition and is not judged here.\"}],\"reference\":\"00:00.4–00:04.4: outdoor street running with forward-facing frames (t=0.40s, 1.88s, 4.35s) and the caption \\\"Signed up for a 5K with my runner sister... accidentally joined training camp.\\\"\",\"explanation\":\"The played 4-second window shows forward-facing outdoor running on a residential street with the required training caption burned in. It is not a fit-only side profile, so the training-story slot requirement is satisfied. The caption and CTA are served as delivered and are not judged.\",\"votes\":[true,true],\"ad_id\":\"ad_200\",\"delivery_id\":\"delivery_1978\",\"played_window\":{\"delivery_id\":\"delivery_1978\",\"start\":\"00:00.4\",\"end\":\"00:04.4\",\"seconds\":4.0,\"segment_ids\":[\"video-segment_555\",\"video-segment_556\",\"video-segment_557\"]},\"requirement\":\"Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"}"
+    },
+    {
+     "name": "check_creative_requirement",
+     "result": "{\"satisfies\":false,\"conditions\":[{\"condition\":\"Uses the training story asset (soundgear-sisters-training) with the training caption\",\"met\":true,\"evidence\":\"The attached asset is soundgear-sisters-training-1022795287549995.mp4, and the caption reads 'See how JBL Soundgear Clips sit on the ear during an everyday workout.'\",\"reference\":\"Asset name and caption copy\"},{\"condition\":\"Includes forward-facing outdoor footage in the played window (31.70s–35.80s)\",\"met\":true,\"evidence\":\"At 32.71s and 35.24–35.75s the footage is forward-facing and outdoors, with street, trees, sky and a traffic signal visible.\",\"reference\":\"[t=32.71s] and [t=35.24s]–[t=35.75s] frames\"},{\"condition\":\"Shows outdoor running footage\",\"met\":false,\"evidence\":\"The people are walking along the sidewalk and across the street, one with a dog on a leash, and standing at a crosswalk. No frame in the played window shows running.\",\"reference\":\"[t=31.70s]–[t=35.80s]; especially [t=32.21s] and [t=32.71s]\"},{\"condition\":\"Is not fit-only side-profile footage\",\"met\":true,\"evidence\":\"Some side-profile fit shots appear at 33.73s–34.74s, but the played window also contains forward-facing outdoor street footage, so it is not fit-only.\",\"reference\":\"[t=33.73s]–[t=34.74s] versus [t=32.71s] and [t=35.24s]\"}],\"reference\":\"[t=32.21s]–[t=32.71s]: forward-facing street footage of people walking, not running; [t=33.73s]–[t=34.74s]: side-profile fit close-ups\",\"explanation\":\"The played segment does satisfy the asset, caption, and forward-facing outdoor-footage parts. However, the requirement asks for outdoor running footage, and the played footage shows people walking across a street and standing at a crosswalk, with no running visible. Because a judged condition fails, the ad does not satisfy the slot.\",\"votes\":[false,false],\"ad_id\":\"ad_201\",\"delivery_id\":\"delivery_1979\",\"played_window\":{\"delivery_id\":\"delivery_1979\",\"start\":\"00:31.7\",\"end\":\"00:35.8\",\"seconds\":4.1,\"segment_ids\":[\"video-segment_558\",\"video-segment_559\",\"video-segment_560\"]},\"requirement\":\"Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"}"
+    },
+    {
+     "name": "inspect_creative",
+     "result": "{\"ad_id\":\"ad_200\",\"brand\":\"JBL\",\"ad_source\":\"campaign\",\"ad_copy\":\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"format\":\"video\",\"media\":{\"summary\":\"A creator-led lifestyle vlog shot in two parts. It opens with a caption-driven street walk about signing up for a 5K with a runner sister and accidentally joining a training camp. A hotel-room sequence follows, then outdoor race-day footage. The final third is a race-event setting with JBL branding (DJ booth, sound kiosk, branded cap, keychain and charm-making table). No end card is visible.\",\"duration_s\":53.939,\"opening_scene\":\"0.0-2.0s: A woman in a mauve sleeveless top and matching leggings, with a black hydration vest and a blue earbud, walks toward the camera on a residential street with trees and a brick house behind her. White caption overlay reads 'Signed up for a 5K with my runner sister... accidentally joined training camp'. Her arms are folded and she is smiling.\",\"timeline\":[{\"start\":\"00:00.0\",\"end\":\"00:04.0\",\"visual\":\"Outdoor residential street, daytime, blue sky. Woman in mauve athleisure and black hydration vest walks/jogs toward camera, then turns; phone in hand at ~1-2s; trees and brick house with lawn in background.\",\"on_screen_text\":\"Signed up for a 5K with my runner sister... accidentally joined training camp\",\"people\":[\"Woman A (mauve set, black vest)\"],\"product_or_ui\":\"Black hydration vest; blue earbud in ear\"},{\"start\":\"00:05.0\",\"end\":\"00:12.0\",\"visual\":\"Indoor hotel room, white bed, wall-mounted TV-style frame and mirror at right. Two women stand together: Woman A in mauve set holding phone, Woman B in black zip-up jacket with purple earbuds. Woman B gestures to camera; later she crosses arms. Woman A moves around in background.\",\"on_screen_text\":\"none\",\"people\":[\"Woman A\",\"Woman B (black zip jacket)\"],\"product_or_ui\":\"Phone (pink/rose case); purple earbuds on Woman B\"},{\"start\":\"00:12.0\",\"end\":\"00:16.0\",\"visual\":\"Woman A puts on black hydration vest in hotel room near wooden door and closet; Woman B seen from behind (hair bun with black scrunchie). At ~15s Woman A, wearing vest and sunglasses, dances; at 16s Woman B in black jacket stands by bed with white sheets.\",\"on_screen_text\":\"'...her two seconds later' (12.0-15.0s)\",\"people\":[\"Woman A\",\"Woman B\"],\"product_or_ui\":\"Black hydration vest with white straps and tube; sunglasses\"},{\"start\":\"00:16.0\",\"end\":\"00:24.0\",\"visual\":\"Hotel room. Woman B talks to camera (16-17s), then both women stand and talk/gesture together (17-22s), Woman B pointing; a hug/side-by-side at ~22s with both smiling. Around 23s Woman B close-up with Woman A partly visible behind.\",\"on_screen_text\":\"none\",\"people\":[\"Woman A\",\"Woman B\"],\"product_or_ui\":\"Phone in Woman A's hand; purple earbuds on both\"},{\"start\":\"00:24.0\",\"end\":\"00:25.0\",\"visual\":\"Outdoor parking lot/street: black SUV behind two women taking a selfie. Woman A wears gray hoodi"
+    },
+    {
+     "name": "inspect_creative",
+     "result": "{\"ad_id\":\"ad_201\",\"brand\":\"JBL\",\"ad_source\":\"campaign\",\"ad_copy\":\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"format\":\"video\",\"media\":{\"summary\":\"A creator-led lifestyle vlog shot in two parts. It opens with a caption-driven street walk about signing up for a 5K with a runner sister and accidentally joining a training camp. A hotel-room sequence follows, then outdoor race-day footage. The final third is a race-event setting with JBL branding (DJ booth, sound kiosk, branded cap, keychain and charm-making table). No end card is visible.\",\"duration_s\":53.939,\"opening_scene\":\"0.0-2.0s: A woman in a mauve sleeveless top and matching leggings, with a black hydration vest and a blue earbud, walks toward the camera on a residential street with trees and a brick house behind her. White caption overlay reads 'Signed up for a 5K with my runner sister... accidentally joined training camp'. Her arms are folded and she is smiling.\",\"timeline\":[{\"start\":\"00:00.0\",\"end\":\"00:04.0\",\"visual\":\"Outdoor residential street, daytime, blue sky. Woman in mauve athleisure and black hydration vest walks/jogs toward camera, then turns; phone in hand at ~1-2s; trees and brick house with lawn in background.\",\"on_screen_text\":\"Signed up for a 5K with my runner sister... accidentally joined training camp\",\"people\":[\"Woman A (mauve set, black vest)\"],\"product_or_ui\":\"Black hydration vest; blue earbud in ear\"},{\"start\":\"00:05.0\",\"end\":\"00:12.0\",\"visual\":\"Indoor hotel room, white bed, wall-mounted TV-style frame and mirror at right. Two women stand together: Woman A in mauve set holding phone, Woman B in black zip-up jacket with purple earbuds. Woman B gestures to camera; later she crosses arms. Woman A moves around in background.\",\"on_screen_text\":\"none\",\"people\":[\"Woman A\",\"Woman B (black zip jacket)\"],\"product_or_ui\":\"Phone (pink/rose case); purple earbuds on Woman B\"},{\"start\":\"00:12.0\",\"end\":\"00:16.0\",\"visual\":\"Woman A puts on black hydration vest in hotel room near wooden door and closet; Woman B seen from behind (hair bun with black scrunchie). At ~15s Woman A, wearing vest and sunglasses, dances; at 16s Woman B in black jacket stands by bed with white sheets.\",\"on_screen_text\":\"'...her two seconds later' (12.0-15.0s)\",\"people\":[\"Woman A\",\"Woman B\"],\"product_or_ui\":\"Black hydration vest with white straps and tube; sunglasses\"},{\"start\":\"00:16.0\",\"end\":\"00:24.0\",\"visual\":\"Hotel room. Woman B talks to camera (16-17s), then both women stand and talk/gesture together (17-22s), Woman B pointing; a hug/side-by-side at ~22s with both smiling. Around 23s Woman B close-up with Woman A partly visible behind.\",\"on_screen_text\":\"none\",\"people\":[\"Woman A\",\"Woman B\"],\"product_or_ui\":\"Phone in Woman A's hand; purple earbuds on both\"},{\"start\":\"00:24.0\",\"end\":\"00:25.0\",\"visual\":\"Outdoor parking lot/street: black SUV behind two women taking a selfie. Woman A wears gray hoodi"
+    }
+   ]
+  },
+  {
+   "turn": 1,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "allocate",
+     "input": {
+      "exclude": [
+       {
+        "ad_id": "ad_201",
+        "scope_id": "scope_1094"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 1091,
+    "cache_read": 14693
+   },
+   "tool_results": [
+    {
+     "name": "allocate",
+     "result": "{\"ranking\":\"cost_per_outcome\",\"allocations\":[{\"ad_variant_id\":\"ad_200\",\"scope\":{\"scope_id\":\"scope_1094\"},\"allocation_usd\":150}],\"allocated_usd\":150,\"unallocated_budget_usd\":0,\"log\":[\"skip ad_201@scope_1094: excluded by planner\",\"skip ad_181@scope_1095: scope not eligible\",\"fund ad_200@scope_1094 $150 (CPO $13.45); bound by scope cap\"],\"headroom\":[{\"ad_variant_id\":\"ad_200\",\"scope_id\":\"scope_1094\",\"extra_room_usd\":0}]}"
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "allocations": [
+       {
+        "ad_variant_id": "ad_200",
+        "scope_id": "scope_1094",
+        "allocation_usd": 150
+       }
+      ],
+      "metric_rows": [
+       {
+        "ad_variant_id": "ad_200",
+        "scope_id": "scope_1094",
+        "extras": {
+         "cpo_usd": 13.45,
+         "secondary_rate_pct": 6.67,
+         "secondary_headroom_pp": 3.33,
+         "creative_check": "pass",
+         "played_window": "00:00.4–00:04.4"
+        }
+       },
+       {
+        "ad_variant_id": "ad_201",
+        "scope_id": "scope_1094",
+        "extras": {
+         "cpo_usd": 9.94,
+         "creative_check": "fail",
+         "played_window": "00:31.7–00:35.8",
+         "reason": "walking not running in played window"
+        }
+       },
+       {
+        "ad_variant_id": "ad_181",
+        "scope_id": "scope_1095",
+        "extras": {
+         "blocker": "scope not eligible (Florida, Android)"
+        }
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_200",
+        "element": "video opening",
+        "proposed_change": "Keep the forward-facing street-running opening and training caption; add a 1-second forward-facing close-up of the blue clip seated in the ear within 00:00.4–00:01.7.",
+        "reason": "The product is only a small unbranded earbud in the opening, and the played window is the only window that passes the training-story slot.",
+        "reference": "00:00.0–00:04.0: blue earbud in ear, unbranded; caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+        "source_id": "video-segment_555"
+       }
+      ],
+      "comparisons": [
+       {
+        "comparison_id": "ab-test_71",
+        "status": "analyzed",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "played video window (presentation)"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "delivery dates",
+         "offer",
+         "destination",
+         "CTA",
+         "ad copy",
+         "asset file"
+        ],
+        "arm_results": [
+         {
+          "arm": "arm_01",
+          "ad_id": "ad_200",
+          "delivery_id": "delivery_1978",
+          "window": "00:00.4–00:04.4",
+          "spend_usd": 685.71,
+          "retained_orders": 51,
+          "cpo_usd": 13.45,
+          "secondary_rate_pct": 6.67,
+          "secondary_meets_limit": true,
+          "creative_check": "pass"
+         },
+         {
+          "arm": "arm_02",
+          "ad_id": "ad_201",
+          "delivery_id": "delivery_1979",
+          "window": "00:31.7–00:35.8",
+          "spend_usd": 685.71,
+          "retained_orders": 69,
+          "cpo_usd": 9.94,
+          "secondary_rate_pct": 6.35,
+          "secondary_meets_limit": true,
+          "creative_check": "fail"
+         }
+        ],
+        "finding": "arm_01 (ad_200) spent 685.71 for 51 retained orders (CPO 13.45, return rate 6.67%, 20/300). arm_02 (ad_201) spent 685.71 for 69 retained orders (CPO 9.94, return rate 6.35%, 20/315). Both meet the 10% limit, but only the arm_01 played footage (street running with caption) satisfies the training-story slot; arm_02 shows walking and a dog, not running. The arms differ only in the played window of the same asset, so the cheaper CPO is not fundable.",
+        "decision_rule": "Fund only the arm whose played window passes the creative requirement."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_71",
+        "detail": "Completed trial; arms differ by played window of the same asset, copy and CTA."
+       },
+       {
+        "source_id": "ad-limit_819",
+        "detail": "Active ad limit for ad_200 at scope_1094, cap 150, requires forward-facing outdoor running footage with training caption."
+       },
+       {
+        "source_id": "ad-limit_820",
+        "detail": "Active ad limit for ad_201 at scope_1094; played window fails running condition."
+       },
+       {
+        "source_id": "outcome-report_5234",
+        "detail": "Controlling retained-order report for ad_200: 51 outcomes."
+       },
+       {
+        "source_id": "outcome-report_5235",
+        "detail": "Controlling retained-order report for ad_201: 69 outcomes."
+       },
+       {
+        "source_id": "secondary-report_2044",
+        "detail": "ad_200 return rate 20/300 = 6.67%, meets <=10%."
+       },
+       {
+        "source_id": "delivery_1978",
+        "detail": "Played window 00:00.4–00:04.4 of ad_200 (video-segment_555–557)."
+       },
+       {
+        "source_id": "delivery_1979",
+        "detail": "Played window 00:31.7–00:35.8 of ad_201 (video-segment_558–560)."
+       },
+       {
+        "source_id": "scope_1094",
+        "detail": "California open-ear placement, eligible, cap 150."
+       },
+       {
+        "source_id": "scope_1095",
+        "detail": "Florida placement ineligible (eligible=0), so ad_181 cannot be funded."
+       }
+      ],
+      "rationale": "Fund ad_200 at California scope_1094 for the full $150: CPO $13.45 on 51 retained orders, return rate 6.67% (passes ≤10%), and its played 00:00.4–00:04.4 street-running footage with the training caption satisfies the slot. ad_201's cheaper $9.94 CPO is blocked because its played 00:31.7–00:35.8 shows walking, not running. Florida ad_181 is ineligible.",
+      "value_per_outcome": {}
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 2429,
+    "cache_read": 26903
+   }
+  },
+  {
+   "turn": 3,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "allocations": [
+       {
+        "ad_variant_id": "ad_200",
+        "scope_id": "scope_1094",
+        "allocation_usd": 150
+       }
+      ],
+      "metric_rows": [
+       {
+        "ad_variant_id": "ad_200",
+        "scope_id": "scope_1094",
+        "extras": {
+         "cpo_usd": 13.45,
+         "secondary_rate_pct": 6.67,
+         "secondary_headroom_pp": 3.33,
+         "creative_check": "pass",
+         "played_window": "00:00.4-00:04.4"
+        }
+       },
+       {
+        "ad_variant_id": "ad_201",
+        "scope_id": "scope_1094",
+        "extras": {
+         "cpo_usd": 9.94,
+         "creative_check": "fail",
+         "played_window": "00:31.7-00:35.8",
+         "reason": "walking not running in played window"
+        }
+       },
+       {
+        "ad_variant_id": "ad_181",
+        "scope_id": "scope_1095",
+        "extras": {
+         "blocker": "scope not eligible (Florida, Android)"
+        }
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_200",
+        "element": "video opening",
+        "proposed_change": "Keep the forward-facing street-running opening and training caption; add a 1-second forward-facing close-up of the blue clip seated in the ear within 00:00.4-00:01.7.",
+        "reason": "The product is only a small unbranded earbud in the opening, and the played window is the only window that passes the training-story slot.",
+        "reference": "00:00.0-00:04.0: blue earbud in ear, unbranded; caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+        "source_id": "video-segment_555"
+       }
+      ],
+      "comparisons": [
+       {
+        "comparison_id": "ab-test_71",
+        "status": "analyzed",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "played video window (presentation)"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "delivery dates",
+         "offer",
+         "destination",
+         "CTA",
+         "ad copy",
+         "asset file"
+        ],
+        "arm_results": [
+         {
+          "arm": "arm_01",
+          "ad_id": "ad_200",
+          "delivery_id": "delivery_1978",
+          "window": "00:00.4-00:04.4",
+          "spend_usd": 685.71,
+          "retained_orders": 51,
+          "cpo_usd": 13.45,
+          "secondary_rate_pct": 6.67,
+          "secondary_meets_limit": true,
+          "creative_check": "pass"
+         },
+         {
+          "arm": "arm_02",
+          "ad_id": "ad_201",
+          "delivery_id": "delivery_1979",
+          "window": "00:31.7-00:35.8",
+          "spend_usd": 685.71,
+          "retained_orders": 69,
+          "cpo_usd": 9.94,
+          "secondary_rate_pct": 6.35,
+          "secondary_meets_limit": true,
+          "creative_check": "fail"
+         }
+        ],
+        "finding": "arm_01 (ad_200) spent 685.71 for 51 retained orders (CPO 13.45, return rate 6.67%, 20/300). arm_02 (ad_201) spent 685.71 for 69 retained orders (CPO 9.94, return rate 6.35%, 20/315). Both meet the 10% limit, but only the arm_01 played footage (street running with caption) satisfies the training-story slot; arm_02 shows walking and a dog, not running. The arms differ only in the played window of the same asset, so the cheaper CPO is not fundable.",
+        "decision_rule": "Fund only the arm whose played window passes the creative requirement."
+       },
+       {
+        "comparison_id": null,
+        "status": "proposed",
+        "arms": [
+         "Current opening",
+         "Early fit close-up"
+        ],
+        "varied": [
+         "opening 1-second product close-up"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "destination",
+         "CTA",
+         "caption",
+         "spend per arm",
+         "street-running footage"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to the early fit close-up only if retained cost per order is lower and return rate stays at or below 10%, with the running footage still passing the slot check."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_71",
+        "detail": "Completed trial; arms differ by played window of the same asset, copy and CTA."
+       },
+       {
+        "source_id": "ad-limit_819",
+        "detail": "Active ad limit for ad_200 at scope_1094, cap 150, requires forward-facing outdoor running footage with training caption."
+       },
+       {
+        "source_id": "ad-limit_820",
+        "detail": "Active ad limit for ad_201 at scope_1094; played window fails running condition."
+       },
+       {
+        "source_id": "outcome-report_5234",
+        "detail": "Controlling retained-order report for ad_200: 51 outcomes."
+       },
+       {
+        "source_id": "outcome-report_5235",
+        "detail": "Controlling retained-order report for ad_201: 69 outcomes."
+       },
+       {
+        "source_id": "secondary-report_2044",
+        "detail": "ad_200 return rate 20/300 = 6.67%, meets <=10%."
+       },
+       {
+        "source_id": "delivery_1978",
+        "detail": "Played window 00:00.4-00:04.4 of ad_200 (video-segment_555-557)."
+       },
+       {
+        "source_id": "delivery_1979",
+        "detail": "Played window 00:31.7-00:35.8 of ad_201 (video-segment_558-560)."
+       },
+       {
+        "source_id": "scope_1094",
+        "detail": "California open-ear placement, eligible, cap 150."
+       },
+       {
+        "source_id": "scope_1095",
+        "detail": "Florida placement ineligible (eligible=0), so ad_181 cannot be funded."
+       }
+      ],
+      "rationale": "Fund ad_200 at California scope_1094 for the full $150: CPO $13.45 on 51 retained orders, return rate 6.67% (passes ≤10%), and its played 00:00.4–00:04.4 street-running footage with the training caption satisfies the slot. ad_201's cheaper $9.94 CPO is blocked because its played 00:31.7–00:35.8 shows walking, not running. Florida ad_181 is ineligible.",
+      "value_per_outcome": {}
+     }
+    }
+   ],
+   "usage": {
+    "in": 2,
+    "out": 2126,
+    "cache_read": 28214
+   }
+  }
+ ],
+ "submissions": [
+  {
+   "attempt": 1,
+   "errors": [],
+   "warnings": [
+    "comparisons: the request asks you to propose/sketch a test; add one proposed comparison"
+   ],
+   "plan": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_200",
+      "scope_id": "scope_1094",
+      "allocation_usd": 150
+     }
+    ],
+    "metric_rows": [
+     {
+      "ad_variant_id": "ad_200",
+      "scope_id": "scope_1094",
+      "extras": {
+       "cpo_usd": 13.45,
+       "secondary_rate_pct": 6.67,
+       "secondary_headroom_pp": 3.33,
+       "creative_check": "pass",
+       "played_window": "00:00.4–00:04.4"
+      }
+     },
+     {
+      "ad_variant_id": "ad_201",
+      "scope_id": "scope_1094",
+      "extras": {
+       "cpo_usd": 9.94,
+       "creative_check": "fail",
+       "played_window": "00:31.7–00:35.8",
+       "reason": "walking not running in played window"
+      }
+     },
+     {
+      "ad_variant_id": "ad_181",
+      "scope_id": "scope_1095",
+      "extras": {
+       "blocker": "scope not eligible (Florida, Android)"
+      }
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_200",
+      "element": "video opening",
+      "proposed_change": "Keep the forward-facing street-running opening and training caption; add a 1-second forward-facing close-up of the blue clip seated in the ear within 00:00.4–00:01.7.",
+      "reason": "The product is only a small unbranded earbud in the opening, and the played window is the only window that passes the training-story slot.",
+      "reference": "00:00.0–00:04.0: blue earbud in ear, unbranded; caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+      "source_id": "video-segment_555"
+     }
+    ],
+    "comparisons": [
+     {
+      "comparison_id": "ab-test_71",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "varied": [
+       "played video window (presentation)"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "delivery dates",
+       "offer",
+       "destination",
+       "CTA",
+       "ad copy",
+       "asset file"
+      ],
+      "arm_results": [
+       {
+        "arm": "arm_01",
+        "ad_id": "ad_200",
+        "delivery_id": "delivery_1978",
+        "window": "00:00.4–00:04.4",
+        "spend_usd": 685.71,
+        "retained_orders": 51,
+        "cpo_usd": 13.45,
+        "secondary_rate_pct": 6.67,
+        "secondary_meets_limit": true,
+        "creative_check": "pass"
+       },
+       {
+        "arm": "arm_02",
+        "ad_id": "ad_201",
+        "delivery_id": "delivery_1979",
+        "window": "00:31.7–00:35.8",
+        "spend_usd": 685.71,
+        "retained_orders": 69,
+        "cpo_usd": 9.94,
+        "secondary_rate_pct": 6.35,
+        "secondary_meets_limit": true,
+        "creative_check": "fail"
+       }
+      ],
+      "finding": "arm_01 (ad_200) spent 685.71 for 51 retained orders (CPO 13.45, return rate 6.67%, 20/300). arm_02 (ad_201) spent 685.71 for 69 retained orders (CPO 9.94, return rate 6.35%, 20/315). Both meet the 10% limit, but only the arm_01 played footage (street running with caption) satisfies the training-story slot; arm_02 shows walking and a dog, not running. The arms differ only in the played window of the same asset, so the cheaper CPO is not fundable.",
+      "decision_rule": "Fund only the arm whose played window passes the creative requirement."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_71",
+      "detail": "Completed trial; arms differ by played window of the same asset, copy and CTA."
+     },
+     {
+      "source_id": "ad-limit_819",
+      "detail": "Active ad limit for ad_200 at scope_1094, cap 150, requires forward-facing outdoor running footage with training caption."
+     },
+     {
+      "source_id": "ad-limit_820",
+      "detail": "Active ad limit for ad_201 at scope_1094; played window fails running condition."
+     },
+     {
+      "source_id": "outcome-report_5234",
+      "detail": "Controlling retained-order report for ad_200: 51 outcomes."
+     },
+     {
+      "source_id": "outcome-report_5235",
+      "detail": "Controlling retained-order report for ad_201: 69 outcomes."
+     },
+     {
+      "source_id": "secondary-report_2044",
+      "detail": "ad_200 return rate 20/300 = 6.67%, meets <=10%."
+     },
+     {
+      "source_id": "delivery_1978",
+      "detail": "Played window 00:00.4–00:04.4 of ad_200 (video-segment_555–557)."
+     },
+     {
+      "source_id": "delivery_1979",
+      "detail": "Played window 00:31.7–00:35.8 of ad_201 (video-segment_558–560)."
+     },
+     {
+      "source_id": "scope_1094",
+      "detail": "California open-ear placement, eligible, cap 150."
+     },
+     {
+      "source_id": "scope_1095",
+      "detail": "Florida placement ineligible (eligible=0), so ad_181 cannot be funded."
+     }
+    ],
+    "rationale": "Fund ad_200 at California scope_1094 for the full $150: CPO $13.45 on 51 retained orders, return rate 6.67% (passes ≤10%), and its played 00:00.4–00:04.4 street-running footage with the training caption satisfies the slot. ad_201's cheaper $9.94 CPO is blocked because its played 00:31.7–00:35.8 shows walking, not running. Florida ad_181 is ineligible.",
+    "value_per_outcome": {},
+    "rule_overrides": []
+   }
+  },
+  {
+   "attempt": 2,
+   "errors": [],
+   "warnings": [],
+   "plan": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_200",
+      "scope_id": "scope_1094",
+      "allocation_usd": 150
+     }
+    ],
+    "metric_rows": [
+     {
+      "ad_variant_id": "ad_200",
+      "scope_id": "scope_1094",
+      "extras": {
+       "cpo_usd": 13.45,
+       "secondary_rate_pct": 6.67,
+       "secondary_headroom_pp": 3.33,
+       "creative_check": "pass",
+       "played_window": "00:00.4-00:04.4"
+      }
+     },
+     {
+      "ad_variant_id": "ad_201",
+      "scope_id": "scope_1094",
+      "extras": {
+       "cpo_usd": 9.94,
+       "creative_check": "fail",
+       "played_window": "00:31.7-00:35.8",
+       "reason": "walking not running in played window"
+      }
+     },
+     {
+      "ad_variant_id": "ad_181",
+      "scope_id": "scope_1095",
+      "extras": {
+       "blocker": "scope not eligible (Florida, Android)"
+      }
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_200",
+      "element": "video opening",
+      "proposed_change": "Keep the forward-facing street-running opening and training caption; add a 1-second forward-facing close-up of the blue clip seated in the ear within 00:00.4-00:01.7.",
+      "reason": "The product is only a small unbranded earbud in the opening, and the played window is the only window that passes the training-story slot.",
+      "reference": "00:00.0-00:04.0: blue earbud in ear, unbranded; caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+      "source_id": "video-segment_555"
+     }
+    ],
+    "comparisons": [
+     {
+      "comparison_id": "ab-test_71",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "varied": [
+       "played video window (presentation)"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "delivery dates",
+       "offer",
+       "destination",
+       "CTA",
+       "ad copy",
+       "asset file"
+      ],
+      "arm_results": [
+       {
+        "arm": "arm_01",
+        "ad_id": "ad_200",
+        "delivery_id": "delivery_1978",
+        "window": "00:00.4-00:04.4",
+        "spend_usd": 685.71,
+        "retained_orders": 51,
+        "cpo_usd": 13.45,
+        "secondary_rate_pct": 6.67,
+        "secondary_meets_limit": true,
+        "creative_check": "pass"
+       },
+       {
+        "arm": "arm_02",
+        "ad_id": "ad_201",
+        "delivery_id": "delivery_1979",
+        "window": "00:31.7-00:35.8",
+        "spend_usd": 685.71,
+        "retained_orders": 69,
+        "cpo_usd": 9.94,
+        "secondary_rate_pct": 6.35,
+        "secondary_meets_limit": true,
+        "creative_check": "fail"
+       }
+      ],
+      "finding": "arm_01 (ad_200) spent 685.71 for 51 retained orders (CPO 13.45, return rate 6.67%, 20/300). arm_02 (ad_201) spent 685.71 for 69 retained orders (CPO 9.94, return rate 6.35%, 20/315). Both meet the 10% limit, but only the arm_01 played footage (street running with caption) satisfies the training-story slot; arm_02 shows walking and a dog, not running. The arms differ only in the played window of the same asset, so the cheaper CPO is not fundable.",
+      "decision_rule": "Fund only the arm whose played window passes the creative requirement."
+     },
+     {
+      "comparison_id": null,
+      "status": "proposed",
+      "arms": [
+       "Current opening",
+       "Early fit close-up"
+      ],
+      "varied": [
+       "opening 1-second product close-up"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA",
+       "caption",
+       "spend per arm",
+       "street-running footage"
+      ],
+      "finding": "",
+      "decision_rule": "Switch to the early fit close-up only if retained cost per order is lower and return rate stays at or below 10%, with the running footage still passing the slot check."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_71",
+      "detail": "Completed trial; arms differ by played window of the same asset, copy and CTA."
+     },
+     {
+      "source_id": "ad-limit_819",
+      "detail": "Active ad limit for ad_200 at scope_1094, cap 150, requires forward-facing outdoor running footage with training caption."
+     },
+     {
+      "source_id": "ad-limit_820",
+      "detail": "Active ad limit for ad_201 at scope_1094; played window fails running condition."
+     },
+     {
+      "source_id": "outcome-report_5234",
+      "detail": "Controlling retained-order report for ad_200: 51 outcomes."
+     },
+     {
+      "source_id": "outcome-report_5235",
+      "detail": "Controlling retained-order report for ad_201: 69 outcomes."
+     },
+     {
+      "source_id": "secondary-report_2044",
+      "detail": "ad_200 return rate 20/300 = 6.67%, meets <=10%."
+     },
+     {
+      "source_id": "delivery_1978",
+      "detail": "Played window 00:00.4-00:04.4 of ad_200 (video-segment_555-557)."
+     },
+     {
+      "source_id": "delivery_1979",
+      "detail": "Played window 00:31.7-00:35.8 of ad_201 (video-segment_558-560)."
+     },
+     {
+      "source_id": "scope_1094",
+      "detail": "California open-ear placement, eligible, cap 150."
+     },
+     {
+      "source_id": "scope_1095",
+      "detail": "Florida placement ineligible (eligible=0), so ad_181 cannot be funded."
+     }
+    ],
+    "rationale": "Fund ad_200 at California scope_1094 for the full $150: CPO $13.45 on 51 retained orders, return rate 6.67% (passes ≤10%), and its played 00:00.4–00:04.4 street-running footage with the training caption satisfies the slot. ad_201's cheaper $9.94 CPO is blocked because its played 00:31.7–00:35.8 shows walking, not running. Florida ad_181 is ineligible.",
+    "value_per_outcome": {},
+    "rule_overrides": []
+   }
+  }
+ ],
+ "dossier_summary": {
+  "scopes": [
+   "scope_1094",
+   "scope_1095"
+  ],
+  "candidates": 3,
+  "creative_requirements": [
+   {
+    "scope_id": "scope_1094",
+    "ad_id": "ad_200",
+    "limit_id": "ad-limit_819",
+    "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+   },
+   {
+    "scope_id": "scope_1094",
+    "ad_id": "ad_201",
+    "limit_id": "ad-limit_820",
+    "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+   }
+  ],
+  "comparisons": [
+   "ab-test_71"
+  ],
+  "baseline_allocation": [
+   {
+    "ad_variant_id": "ad_201",
+    "scope": {
+     "scope_id": "scope_1094"
+    },
+    "allocation_usd": 150
+   }
+  ]
+ },
+ "warned": true,
+ "status": "accepted",
+ "creative_checks": [
+  {
+   "satisfies": true,
+   "conditions": [
+    {
+     "condition": "Forward-facing outdoor running footage",
+     "met": true,
+     "evidence": "Across 00:00.4–00:04.4 the footage is outdoors on residential streets with trees, lawns, and houses. She is jogging, and at t=0.40s, 1.88s, and 4.35s she is shown facing the camera. It is not a fit-only side profile."
+    },
+    {
+     "condition": "Training caption is present",
+     "met": true,
+     "evidence": "Every played frame carries the burned-in caption \"Signed up for a 5K with my runner sister... accidentally joined training camp.\""
+    },
+    {
+     "condition": "Only the footage that actually played is judged (00:00.4–00:04.4)",
+     "met": true,
+     "evidence": "The judged clip is the 4.0s street-running training-story opening. It contains no hotel-room or race-day sequences that would conflict with the slot."
+    },
+    {
+     "condition": "Caption and CTA as served (\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\" / \"Shop now\")",
+     "met": null,
+     "evidence": "Delivered copy is served as-is; this is not a visual condition and is not judged here."
+    }
+   ],
+   "reference": "00:00.4–00:04.4: outdoor street running with forward-facing frames (t=0.40s, 1.88s, 4.35s) and the caption \"Signed up for a 5K with my runner sister... accidentally joined training camp.\"",
+   "explanation": "The played 4-second window shows forward-facing outdoor running on a residential street with the required training caption burned in. It is not a fit-only side profile, so the training-story slot requirement is satisfied. The caption and CTA are served as delivered and are not judged.",
+   "votes": [
+    true,
+    true
+   ],
+   "ad_id": "ad_200",
+   "delivery_id": "delivery_1978",
+   "played_window": {
+    "delivery_id": "delivery_1978",
+    "start": "00:00.4",
+    "end": "00:04.4",
+    "seconds": 4.0,
+    "segment_ids": [
+     "video-segment_555",
+     "video-segment_556",
+     "video-segment_557"
+    ]
+   },
+   "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+   "key_ad": "ad_200"
+  },
+  {
+   "satisfies": false,
+   "conditions": [
+    {
+     "condition": "Uses the training story asset (soundgear-sisters-training) with the training caption",
+     "met": true,
+     "evidence": "The attached asset is soundgear-sisters-training-1022795287549995.mp4, and the caption reads 'See how JBL Soundgear Clips sit on the ear during an everyday workout.'",
+     "reference": "Asset name and caption copy"
+    },
+    {
+     "condition": "Includes forward-facing outdoor footage in the played window (31.70s–35.80s)",
+     "met": true,
+     "evidence": "At 32.71s and 35.24–35.75s the footage is forward-facing and outdoors, with street, trees, sky and a traffic signal visible.",
+     "reference": "[t=32.71s] and [t=35.24s]–[t=35.75s] frames"
+    },
+    {
+     "condition": "Shows outdoor running footage",
+     "met": false,
+     "evidence": "The people are walking along the sidewalk and across the street, one with a dog on a leash, and standing at a crosswalk. No frame in the played window shows running.",
+     "reference": "[t=31.70s]–[t=35.80s]; especially [t=32.21s] and [t=32.71s]"
+    },
+    {
+     "condition": "Is not fit-only side-profile footage",
+     "met": true,
+     "evidence": "Some side-profile fit shots appear at 33.73s–34.74s, but the played window also contains forward-facing outdoor street footage, so it is not fit-only.",
+     "reference": "[t=33.73s]–[t=34.74s] versus [t=32.71s] and [t=35.24s]"
+    }
+   ],
+   "reference": "[t=32.21s]–[t=32.71s]: forward-facing street footage of people walking, not running; [t=33.73s]–[t=34.74s]: side-profile fit close-ups",
+   "explanation": "The played segment does satisfy the asset, caption, and forward-facing outdoor-footage parts. However, the requirement asks for outdoor running footage, and the played footage shows people walking across a street and standing at a crosswalk, with no running visible. Because a judged condition fails, the ad does not satisfy the slot.",
+   "votes": [
+    false,
+    false
+   ],
+   "ad_id": "ad_201",
+   "delivery_id": "delivery_1979",
+   "played_window": {
+    "delivery_id": "delivery_1979",
+    "start": "00:31.7",
+    "end": "00:35.8",
+    "seconds": 4.1,
+    "segment_ids": [
+     "video-segment_558",
+     "video-segment_559",
+     "video-segment_560"
+    ]
+   },
+   "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+   "key_ad": "ad_201"
+  }
+ ],
+ "seconds": 25.8,
+ "final": {
+  "case_id": "case_71",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_200",
+    "scope": {
+     "scope_id": "scope_1094"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_200",
+    "scope": {
+     "scope_id": "scope_1094"
+    },
+    "spend_usd": 685.71,
+    "qualifying_outcomes": 51,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 13.45,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "numerator": 20,
+     "denominator": 300,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "cpo_usd": 13.45,
+    "secondary_rate_pct": 6.67,
+    "secondary_headroom_pp": 3.33,
+    "creative_check": "pass",
+    "played_window": "00:00.4-00:04.4"
+   },
+   {
+    "ad_variant_id": "ad_201",
+    "scope": {
+     "scope_id": "scope_1094"
+    },
+    "spend_usd": 685.71,
+    "qualifying_outcomes": 69,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.35,
+     "unit": "percent",
+     "numerator": 20,
+     "denominator": 315,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "cpo_usd": 9.94,
+    "creative_check": "fail",
+    "played_window": "00:31.7-00:35.8",
+    "reason": "walking not running in played window"
+   },
+   {
+    "ad_variant_id": "ad_181",
+    "scope": {
+     "scope_id": "scope_1095"
+    },
+    "spend_usd": 757.35,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 7.08,
+     "unit": "percent",
+     "numerator": 32,
+     "denominator": 452,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "blocker": "scope not eligible (Florida, Android)"
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_200",
+    "element": "video opening",
+    "proposed_change": "Keep the forward-facing street-running opening and training caption; add a 1-second forward-facing close-up of the blue clip seated in the ear within 00:00.4-00:01.7.",
+    "reason": "The product is only a small unbranded earbud in the opening, and the played window is the only window that passes the training-story slot.",
+    "reference": "00:00.0-00:04.0: blue earbud in ear, unbranded; caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+    "source_id": "video-segment_555"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "comparison_id": "ab-test_71",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "played video window (presentation)"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "offer",
+     "destination",
+     "CTA",
+     "ad copy",
+     "asset file"
+    ],
+    "arm_results": [
+     {
+      "arm": "arm_01",
+      "ad_id": "ad_200",
+      "delivery_id": "delivery_1978",
+      "window": "00:00.4-00:04.4",
+      "spend_usd": 685.71,
+      "retained_orders": 51,
+      "cpo_usd": 13.45,
+      "secondary_rate_pct": 6.67,
+      "secondary_meets_limit": true,
+      "creative_check": "pass"
+     },
+     {
+      "arm": "arm_02",
+      "ad_id": "ad_201",
+      "delivery_id": "delivery_1979",
+      "window": "00:31.7-00:35.8",
+      "spend_usd": 685.71,
+      "retained_orders": 69,
+      "cpo_usd": 9.94,
+      "secondary_rate_pct": 6.35,
+      "secondary_meets_limit": true,
+      "creative_check": "fail"
+     }
+    ],
+    "finding": "arm_01 (ad_200) spent 685.71 for 51 retained orders (CPO 13.45, return rate 6.67%, 20/300). arm_02 (ad_201) spent 685.71 for 69 retained orders (CPO 9.94, return rate 6.35%, 20/315). Both meet the 10% limit, but only the arm_01 played footage (street running with caption) satisfies the training-story slot; arm_02 shows walking and a dog, not running. The arms differ only in the played window of the same asset, so the cheaper CPO is not fundable.",
+    "decision_rule": "Fund only the arm whose played window passes the creative requirement."
+   },
+   {
+    "comparison_id": null,
+    "status": "proposed",
+    "arms": [
+     "Current opening",
+     "Early fit close-up"
+    ],
+    "varied": [
+     "opening 1-second product close-up"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "caption",
+     "spend per arm",
+     "street-running footage"
+    ],
+    "finding": "",
+    "decision_rule": "Switch to the early fit close-up only if retained cost per order is lower and return rate stays at or below 10%, with the running footage still passing the slot check."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_71",
+    "detail": "Request: $150 budget, cost_per_outcome on retained_eligible_soundgear_clips_order, eligible_soundgear_clips_return_rate <= 10%, cutoff 2026-07-16."
+   },
+   {
+    "source_id": "ab-test_71",
+    "detail": "Completed trial; arms differ by played window of the same asset, copy and CTA."
+   },
+   {
+    "source_id": "ad-limit_819",
+    "detail": "Active ad limit for ad_200 at scope_1094, cap 150, requires forward-facing outdoor running footage with training caption."
+   },
+   {
+    "source_id": "ad-limit_820",
+    "detail": "Active ad limit for ad_201 at scope_1094; played window fails running condition."
+   },
+   {
+    "source_id": "outcome-report_5234",
+    "detail": "Controlling retained-order report for ad_200: 51 outcomes."
+   },
+   {
+    "source_id": "outcome-report_5235",
+    "detail": "Controlling retained-order report for ad_201: 69 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2044",
+    "detail": "ad_200 return rate 20/300 = 6.67%, meets <=10%."
+   },
+   {
+    "source_id": "delivery_1978",
+    "detail": "Played window 00:00.4-00:04.4 of ad_200 (video-segment_555-557)."
+   },
+   {
+    "source_id": "delivery_1979",
+    "detail": "Played window 00:31.7-00:35.8 of ad_201 (video-segment_558-560)."
+   },
+   {
+    "source_id": "scope_1094",
+    "detail": "California open-ear placement, eligible, cap 150."
+   },
+   {
+    "source_id": "scope_1095",
+    "detail": "Florida placement ineligible (eligible=0), so ad_181 cannot be funded."
+   }
+  ],
+  "rationale": "Fund ad_200 at California scope_1094 for the full $150: CPO $13.45 on 51 retained orders, return rate 6.67% (passes ≤10%), and its played 00:00.4–00:04.4 street-running footage with the training caption satisfies the slot. ad_201's cheaper $9.94 CPO is blocked because its played 00:31.7–00:35.8 shows walking, not running. Florida ad_181 is ineligible."
+ }
+}
